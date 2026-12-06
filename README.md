@@ -32,9 +32,22 @@ I usually keep the game server offline. If you’d like to try it,
 [message me on LinkedIn](https://www.linkedin.com/in/adam-drobn%C3%BD-03521035b/)
 and I’ll start it for a demo.
 
+### HiringApp
+
+I built HiringApp as an independent project for professional recruiting.
+Candidates choose what employers can see, and employers can search by job,
+see why candidates matched, and shortlist them for review. I used SvelteKit,
+Kotlin/Spring Boot, and PostgreSQL. I discontinued it because Drunken World
+was simply more fun to build.
+
+[Repository](https://github.com/Adamko5/HiringApp)
+
 ### Other projects
 
 - **Spring auth and storage lab** - Passkey login, OpenID Connect, and
   S3-compatible file storage. [Repository](https://github.com/Adamko5/general_fullstack_dev)
 - **Kubernetes lab** - Building a cluster from Linux VMs
   with kubeadm. [Repository](https://github.com/Adamko5/k8s_practice_rest)
+- **ESP32** - I wanted to get hands-on with hardware, so I started this
+  educational repo for electronics and firmware experiments.
+  [Repository](https://github.com/Adamko5/ESP32)
